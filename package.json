@@ -1,0 +1,43 @@
+{
+	"name": "inworld-voice-agent",
+	"module": "src/server/index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "vite build && bun --hot src/server/index.ts",
+		"build": "vite build",
+		"start": "bun src/server/index.ts",
+		"lint": "eslint src --ext .ts,.tsx --fix && prettier --write \"src/**/*.{ts,tsx}\""
+	},
+	"devDependencies": {
+		"@types/bun": "1.3.6",
+		"@types/crypto-js": "4.2.2",
+		"@types/react": "19.2.9",
+		"@types/react-dom": "19.2.3",
+		"@typescript-eslint/eslint-plugin": "7.18.0",
+		"@typescript-eslint/parser": "7.18.0",
+		"@vitejs/plugin-react": "5.1.2",
+		"eslint": "8.57.1",
+		"eslint-config-prettier": "9.1.2",
+		"eslint-import-resolver-typescript": "3.10.1",
+		"eslint-plugin-import": "2.32.0",
+		"eslint-plugin-react": "7.37.5",
+		"eslint-plugin-react-hooks": "4.6.2",
+		"prettier": "3.8.1",
+		"vite": "7.3.1"
+	},
+	"peerDependencies": {
+		"typescript": "5.9.3"
+	},
+	"dependencies": {
+		"@elysiajs/static": "1.4.7",
+		"@tailwindcss/vite": "^4.1.18",
+		"crypto-js": "4.2.0",
+		"dayjs": "^1.11.19",
+		"elysia": "1.4.22",
+		"react": "19.2.4",
+		"react-dom": "19.2.4",
+		"tailwindcss": "^4.1.18",
+		"zod": "3.25.34"
+	}
+}
